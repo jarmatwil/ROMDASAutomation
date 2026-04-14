@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "jTl+tZJviVE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\jmwil\\source\\repos\\ROMDAS Automation\\ROMDAS Automation\\ROMDAS Automation.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\jmwil\\.nuget\\packages\\microsoft.extensions.configuration\\10.0.5\\microsoft.extensions.configuration.10.0.5.nupkg.sha512",
+    "C:\\Users\\jmwil\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\10.0.5\\microsoft.extensions.configuration.abstractions.10.0.5.nupkg.sha512",
+    "C:\\Users\\jmwil\\.nuget\\packages\\microsoft.extensions.configuration.fileextensions\\10.0.5\\microsoft.extensions.configuration.fileextensions.10.0.5.nupkg.sha512",
+    "C:\\Users\\jmwil\\.nuget\\packages\\microsoft.extensions.configuration.ini\\10.0.5\\microsoft.extensions.configuration.ini.10.0.5.nupkg.sha512",
+    "C:\\Users\\jmwil\\.nuget\\packages\\microsoft.extensions.fileproviders.abstractions\\10.0.5\\microsoft.extensions.fileproviders.abstractions.10.0.5.nupkg.sha512",
+    "C:\\Users\\jmwil\\.nuget\\packages\\microsoft.extensions.fileproviders.physical\\10.0.5\\microsoft.extensions.fileproviders.physical.10.0.5.nupkg.sha512",
+    "C:\\Users\\jmwil\\.nuget\\packages\\microsoft.extensions.filesystemglobbing\\10.0.5\\microsoft.extensions.filesystemglobbing.10.0.5.nupkg.sha512",
+    "C:\\Users\\jmwil\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.5\\microsoft.extensions.primitives.10.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}

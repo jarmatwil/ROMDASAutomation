@@ -1,0 +1,29 @@
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\bin\Release\net10.0-windows\ROMDAS Automation.exe
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\bin\Release\net10.0-windows\ROMDAS Automation.dll.config
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\bin\Release\net10.0-windows\ROMDAS Automation.deps.json
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\bin\Release\net10.0-windows\ROMDAS Automation.runtimeconfig.json
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\bin\Release\net10.0-windows\ROMDAS Automation.dll
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\bin\Release\net10.0-windows\ROMDAS Automation.pdb
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\bin\Release\net10.0-windows\Microsoft.Extensions.Configuration.dll
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\bin\Release\net10.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\bin\Release\net10.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\bin\Release\net10.0-windows\Microsoft.Extensions.Configuration.Ini.dll
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\bin\Release\net10.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\bin\Release\net10.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\bin\Release\net10.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\bin\Release\net10.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\obj\Release\net10.0-windows\ROMDAS Automation.csproj.AssemblyReference.cache
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\obj\Release\net10.0-windows\ROMDAS_Automation.MainWindow.resources
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\obj\Release\net10.0-windows\ROMDAS_Automation.Settings.resources
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\obj\Release\net10.0-windows\ROMDAS Automation.csproj.GenerateResource.cache
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\obj\Release\net10.0-windows\ROMDAS Automation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\obj\Release\net10.0-windows\ROMDAS Automation.AssemblyInfoInputs.cache
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\obj\Release\net10.0-windows\ROMDAS Automation.AssemblyInfo.cs
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\obj\Release\net10.0-windows\ROMDAS Automation.csproj.CoreCompileInputs.cache
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\obj\Release\net10.0-windows\ROMDAS Automation.sourcelink.json
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\obj\Release\net10.0-windows\ROMDAS A.B6A1C554.Up2Date
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\obj\Release\net10.0-windows\ROMDAS Automation.dll
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\obj\Release\net10.0-windows\refint\ROMDAS Automation.dll
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\obj\Release\net10.0-windows\ROMDAS Automation.pdb
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\obj\Release\net10.0-windows\ROMDAS Automation.genruntimeconfig.cache
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\obj\Release\net10.0-windows\ref\ROMDAS Automation.dll

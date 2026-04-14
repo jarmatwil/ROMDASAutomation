@@ -1,0 +1,14 @@
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\bin\Release\net10.0-windows\publish\ROMDAS Automation.exe
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\bin\Release\net10.0-windows\publish\ROMDAS Automation.dll
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\bin\Release\net10.0-windows\publish\ROMDAS Automation.deps.json
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\bin\Release\net10.0-windows\publish\ROMDAS Automation.runtimeconfig.json
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\bin\Release\net10.0-windows\publish\ROMDAS Automation.dll.config
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\bin\Release\net10.0-windows\publish\ROMDAS Automation.pdb
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\bin\Release\net10.0-windows\publish\Microsoft.Extensions.Configuration.dll
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\bin\Release\net10.0-windows\publish\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\bin\Release\net10.0-windows\publish\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\bin\Release\net10.0-windows\publish\Microsoft.Extensions.Configuration.Ini.dll
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\bin\Release\net10.0-windows\publish\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\bin\Release\net10.0-windows\publish\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\bin\Release\net10.0-windows\publish\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\jmwil\source\repos\ROMDAS Automation\ROMDAS Automation\bin\Release\net10.0-windows\publish\Microsoft.Extensions.Primitives.dll

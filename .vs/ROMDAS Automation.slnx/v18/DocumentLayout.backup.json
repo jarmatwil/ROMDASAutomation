@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jmwil\\source\\repos\\ROMDAS Automation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4CB29BD3-8DA3-4A4E-A440-FB620F0BAFF1}|ROMDAS Automation\\ROMDAS Automation.csproj|c:\\users\\jmwil\\source\\repos\\romdas automation\\romdas automation\\mainwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CB29BD3-8DA3-4A4E-A440-FB620F0BAFF1}|ROMDAS Automation\\ROMDAS Automation.csproj|solutionrelative:romdas automation\\mainwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CB29BD3-8DA3-4A4E-A440-FB620F0BAFF1}|ROMDAS Automation\\ROMDAS Automation.csproj|c:\\users\\jmwil\\source\\repos\\romdas automation\\romdas automation\\settingsmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CB29BD3-8DA3-4A4E-A440-FB620F0BAFF1}|ROMDAS Automation\\ROMDAS Automation.csproj|solutionrelative:romdas automation\\settingsmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CB29BD3-8DA3-4A4E-A440-FB620F0BAFF1}|ROMDAS Automation\\ROMDAS Automation.csproj|c:\\users\\jmwil\\source\\repos\\romdas automation\\romdas automation\\processor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CB29BD3-8DA3-4A4E-A440-FB620F0BAFF1}|ROMDAS Automation\\ROMDAS Automation.csproj|solutionrelative:romdas automation\\processor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CB29BD3-8DA3-4A4E-A440-FB620F0BAFF1}|ROMDAS Automation\\ROMDAS Automation.csproj|c:\\users\\jmwil\\source\\repos\\romdas automation\\romdas automation\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4CB29BD3-8DA3-4A4E-A440-FB620F0BAFF1}|ROMDAS Automation\\ROMDAS Automation.csproj|solutionrelative:romdas automation\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CB29BD3-8DA3-4A4E-A440-FB620F0BAFF1}|ROMDAS Automation\\ROMDAS Automation.csproj|c:\\users\\jmwil\\source\\repos\\romdas automation\\romdas automation\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CB29BD3-8DA3-4A4E-A440-FB620F0BAFF1}|ROMDAS Automation\\ROMDAS Automation.csproj|solutionrelative:romdas automation\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CB29BD3-8DA3-4A4E-A440-FB620F0BAFF1}|ROMDAS Automation\\ROMDAS Automation.csproj|c:\\users\\jmwil\\source\\repos\\romdas automation\\romdas automation\\romdas automation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4CB29BD3-8DA3-4A4E-A440-FB620F0BAFF1}|ROMDAS Automation\\ROMDAS Automation.csproj|solutionrelative:romdas automation\\romdas automation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.cs",
+              "DocumentMoniker": "C:\\Users\\jmwil\\source\\repos\\ROMDAS Automation\\ROMDAS Automation\\MainWindow.cs",
+              "RelativeDocumentMoniker": "ROMDAS Automation\\MainWindow.cs",
+              "ToolTip": "C:\\Users\\jmwil\\source\\repos\\ROMDAS Automation\\ROMDAS Automation\\MainWindow.cs",
+              "RelativeToolTip": "ROMDAS Automation\\MainWindow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T06:28:09.394Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SettingsManager.cs",
+              "DocumentMoniker": "C:\\Users\\jmwil\\source\\repos\\ROMDAS Automation\\ROMDAS Automation\\SettingsManager.cs",
+              "RelativeDocumentMoniker": "ROMDAS Automation\\SettingsManager.cs",
+              "ToolTip": "C:\\Users\\jmwil\\source\\repos\\ROMDAS Automation\\ROMDAS Automation\\SettingsManager.cs",
+              "RelativeToolTip": "ROMDAS Automation\\SettingsManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:55:06.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Settings.cs",
+              "DocumentMoniker": "C:\\Users\\jmwil\\source\\repos\\ROMDAS Automation\\ROMDAS Automation\\Settings.cs",
+              "RelativeDocumentMoniker": "ROMDAS Automation\\Settings.cs",
+              "ToolTip": "C:\\Users\\jmwil\\source\\repos\\ROMDAS Automation\\ROMDAS Automation\\Settings.cs",
+              "RelativeToolTip": "ROMDAS Automation\\Settings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:52:55.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Settings.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\jmwil\\source\\repos\\ROMDAS Automation\\ROMDAS Automation\\Settings.cs",
+              "RelativeDocumentMoniker": "ROMDAS Automation\\Settings.cs",
+              "ToolTip": "C:\\Users\\jmwil\\source\\repos\\ROMDAS Automation\\ROMDAS Automation\\Settings.cs [Design]",
+              "RelativeToolTip": "ROMDAS Automation\\Settings.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:52:47.503Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Processor.cs",
+              "DocumentMoniker": "C:\\Users\\jmwil\\source\\repos\\ROMDAS Automation\\ROMDAS Automation\\Processor.cs",
+              "RelativeDocumentMoniker": "ROMDAS Automation\\Processor.cs",
+              "ToolTip": "C:\\Users\\jmwil\\source\\repos\\ROMDAS Automation\\ROMDAS Automation\\Processor.cs",
+              "RelativeToolTip": "ROMDAS Automation\\Processor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:22:32.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ROMDAS Automation",
+              "DocumentMoniker": "C:\\Users\\jmwil\\source\\repos\\ROMDAS Automation\\ROMDAS Automation\\ROMDAS Automation.csproj",
+              "RelativeDocumentMoniker": "ROMDAS Automation\\ROMDAS Automation.csproj",
+              "ToolTip": "C:\\Users\\jmwil\\source\\repos\\ROMDAS Automation\\ROMDAS Automation\\ROMDAS Automation.csproj",
+              "RelativeToolTip": "ROMDAS Automation\\ROMDAS Automation.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-14T12:04:06.919Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
