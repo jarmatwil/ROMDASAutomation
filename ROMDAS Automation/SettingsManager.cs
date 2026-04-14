@@ -31,11 +31,29 @@ namespace ROMDAS_Automation
         public void SetProject(string p)
         {
             Project = p;
+            writeData("project", p);
         }
 
         public void setPath(string p)
         {
             Path = p;
+            writeData("path", p);
+        }
+
+
+        private void writeData(string key, string value) { 
+            Configuration config = ConfigurationManager.OpenExeConfiguration(ConfigurationUserLevel.None);
+            var settings = config.AppSettings.Settings;
+            if (settings[key] == null)
+            {
+                settings.Add(key, value);
+            }
+            else
+            {
+                settings[key].Value = value;
+            }
+            config.Save(ConfigurationSaveMode.Modified);
+            ConfigurationManager.RefreshSection(config.AppSettings.SectionInformation.Name);
         }
 
     }

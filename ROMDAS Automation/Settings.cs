@@ -22,6 +22,8 @@ namespace ROMDAS_Automation
 
         }
 
+        
+
         private void SetProjectButton_Click(object sender, EventArgs e)
         {
             settingsManager.SetProject(ProjectTextBox.Text);
