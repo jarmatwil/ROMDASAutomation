@@ -122,7 +122,10 @@
             Controls.Add(FolderLabel);
             Controls.Add(label1);
             Controls.Add(CreateFolderButton);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
             Name = "MainWindow";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "ROMDAS Daily Setup";
             Load += Form1_Load;
             ResumeLayout(false);

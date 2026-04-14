@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ROMDAS Automation")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8608afb6eb42213531522eb6e6ec849f6fc5ffe4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2377946e9b3c5725cd6bbebb3eb35e1da44575ea")]
 [assembly: System.Reflection.AssemblyProductAttribute("ROMDAS Automation")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ROMDAS Automation")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

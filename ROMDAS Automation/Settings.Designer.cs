@@ -141,6 +141,7 @@
             Controls.Add(ProjectTextBox);
             Controls.Add(SetProjectButton);
             Name = "Settings";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "Settings";
             Load += Form1_Load;
             ResumeLayout(false);
