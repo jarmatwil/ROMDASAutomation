@@ -1,8 +1,3 @@
-using System.Configuration;
-using System.Text;
-using System.Xml;
-using System.Xml.Linq;
-
 namespace ROMDAS_Automation
 {
     public partial class MainWindow : Form
@@ -27,6 +22,11 @@ namespace ROMDAS_Automation
         private void CreateFolderButton_Click(object sender, EventArgs e)
         {
             if (IsProjectNameEmpty()) return;
+            if(!Directory.Exists("A:") || !Directory.Exists("B:"))
+            {
+                FolderLabel.Text = "Error. No A or B drives on this device.";
+                return;
+            }
             GenerateFolders();
             FolderLabel.Text = "Successfully created new folders in A and B drives.";
         }

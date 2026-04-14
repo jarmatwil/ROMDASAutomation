@@ -1,8 +1,3 @@
-using System.Configuration;
-using System.Text;
-using System.Xml;
-using System.Xml.Linq;
-
 namespace ROMDAS_Automation
 {
     public partial class Settings : Form
